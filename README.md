@@ -61,3 +61,7 @@ Click the Colab badge above and run the notebook top to bottom (it installs `sci
 - Analyze the women's e-mail arm and compare the two treatments
 - Test on a larger dataset (for example the Criteo uplift dataset)
 - Train spend-based models, and use multi-treatment uplift methods
+
+## License
+
+This project is released under the MIT License (see the LICENSE file).
